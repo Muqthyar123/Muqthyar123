@@ -56,7 +56,7 @@
 I'm a final-year Computer Science Engineering student pursuing a B.Tech at **Narasaraopeta Engineering College**, with strong foundations in Core Java, Object-Oriented Programming, Data Structures & Algorithms and SQL.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,c,js,html,css,react,fastapi,mongodb,mysql,firebase,docker,git,github,vercel,vscode&theme=dark" alt="My skills"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Muqthyar123&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub trophies"/>
 </p>
 
 - 💻 Comfortable with Java, React, FastAPI, MongoDB and REST APIs.

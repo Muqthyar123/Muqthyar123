@@ -305,12 +305,11 @@ Apache Airflow • Spark • PostgreSQL • Docker
 
 <div align="center">
 
-/*<h3>🌟 "Consistent commits and curious learning, one project at a tim" ✨</h3>*/
 <h3>🌟 "Where patience meets code, magic happens" ✨</h3>
 
 <p><b>Thanks for visiting! Let's build something amazing together 🚀</b></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4a5d0,100:8c9be8&height=120&section=footer" width="100%" alt="Footer wave"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=5E5CB5&height=120&section=footer" width="100%" alt="Footer wave"/>
 
 </div>
 

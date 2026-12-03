@@ -307,7 +307,6 @@ Apache Airflow • Spark • PostgreSQL • Docker
 
 <h3>🌟 "Where patience meets code, magic happens" ✨</h3>
 
-<p><b>Thanks for visiting! Let's build something amazing together 🚀</b></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=5E5CB5&height=120&section=footer" width="100%" alt="Footer wave"/>
 

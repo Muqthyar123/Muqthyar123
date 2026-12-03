@@ -305,7 +305,8 @@ Apache Airflow • Spark • PostgreSQL • Docker
 
 <div align="center">
 
-<h3>🌟 "Consistent commits and curious learning, one project at a time" ✨</h3>
+/*<h3>🌟 "Consistent commits and curious learning, one project at a tim" ✨</h3>*/
+<h3>🌟 "Where patience meets code, magic happens" ✨</h3>
 
 <p><b>Thanks for visiting! Let's build something amazing together 🚀</b></p>
 
@@ -319,7 +320,7 @@ Apache Airflow • Spark • PostgreSQL • Docker
 
 <p><b>Made with ❤️, ☕, and countless hours of coding by Shaik Meera Muqthyar</b></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=520&lines=Java+Full+Stack+Developer;Computer+Science+Engineering+Student" alt="Role typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=520&lines=Java+Full+Stack+Developer;Computer+Science+Engineering+Student;Turning+Ideas+into+Real+Projects" alt="Role typing animation"/>
 
 </div>
 

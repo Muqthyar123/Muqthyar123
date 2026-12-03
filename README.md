@@ -297,3 +297,29 @@ Apache Airflow • Spark • PostgreSQL • Docker
 <p align="center">
   <i>Thanks for visiting my profile! Feel free to explore my repositories and connect with me.</i>
 </p>
+
+
+<!-- ===================== FOOTER ===================== -->
+
+<hr/>
+
+<div align="center">
+
+<h3>🌟 "Consistent commits and curious learning, one project at a time" ✨</h3>
+
+<p><b>Thanks for visiting! Let's build something amazing together 🚀</b></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4a5d0,100:8c9be8&height=120&section=footer" width="100%" alt="Footer wave"/>
+
+</div>
+
+<hr/>
+
+<div align="center">
+
+<p><b>Made with ❤️, ☕, and countless hours of coding by Shaik Meera Muqthyar</b></p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=520&lines=Java+Full+Stack+Developer;Computer+Science+Engineering+Student" alt="Role typing animation"/>
+
+</div>
+

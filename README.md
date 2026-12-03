@@ -55,7 +55,7 @@
 
 I'm a final-year Computer Science Engineering student pursuing a B.Tech at **Narasaraopeta Engineering College**, with strong foundations in Core Java, Object-Oriented Programming, Data Structures & Algorithms and SQL.
 
-<img align="right" width="300" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coding animation"/>
+<img align="right" width="300" src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" alt="Coding animation"/>
 
 - 💻 Comfortable with Java, React, FastAPI, MongoDB and REST APIs.
 - 🚀 Interested in Java Full Stack and Backend Development.
